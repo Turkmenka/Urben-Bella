@@ -1,0 +1,768 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+$text-color: #684132;
+$background-color: #F5E7E6;
+$font-family: "Lora", serif;
+$gradient-start: #AF7D72;
+$gradient-end: #F8D0C8;
+$size50: 50px;
+$size200: 200px;
+$size500: 500px;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: $text-color;
+    font-family: $font-family;
+    img{
+        width: $size200;
+    }
+}
+
+/* top bar section start */
+.topbar{
+    background: linear-gradient(90deg, #AF7D72 0%, #F8D0C8 50%, #AF7D72 100%);
+    width: 100%;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: $size200;
+}
+
+/* header section start */
+.header{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .header_logo{
+        img{
+            margin-left: $size50 * 4;
+            width: 320px;
+        }
+    }
+    .header_icon{
+        i{
+            margin-right: 20px;
+            font-weight: 600;
+            font-size: 22px;
+                &:hover{
+                    color:darken($text-color,15%);
+                }
+        }
+    }
+}
+
+/* navbar section start */
+.navbar{
+    width: 100%;
+    height: 120px;
+    padding-top: 20px;
+    background-color: $background-color;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+        ul{
+            list-style: none;
+            display: flex;
+            gap: 130px;
+                li{
+                    font-size: 18px;
+                    font-weight: 500;
+                    cursor: pointer;
+                        a{
+                            text-decoration: none;
+                            color: $text-color;
+                            font-size: 18px;
+                            font-weight: 500;
+                                &:hover{
+                                    color: darken($text-color, 15%);
+                                }   
+        }
+                }
+        }
+}
+
+/* hero section start */
+.hero{
+    width: 100%;
+    height: 700px;
+    background:url('/img/hero_bg.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+        .hero_img{
+            img{
+                width: $size500 * 1.95;
+                margin-bottom: 5px;
+            }
+        }
+        .hero_text{
+            text-align: center;
+            h1{
+                font-weight: 300;
+                font-size: $size50 * 4.2;
+                padding-right: $size50;
+                line-height: $size200;
+            }
+            p{
+                font-size: 30px;
+                font-weight: 400;
+                margin: 60px 0 30px 0;
+            }
+            .btn{
+                margin-top: 30px;
+                padding: 15px 30px;
+                font-size: 18px;
+                font-weight: 500;
+                color: $text-color;
+                background: linear-gradient(90deg, #AF7D72 0%, #F8D0C8 50%, #AF7D72 100%);
+                border: none;
+                cursor: pointer;
+                    &:hover{
+                        background-color: darken($text-color, 15%);
+                    }
+            } 
+        }   
+}
+
+#line{
+    height: $size50;
+}
+
+/* category section start */
+.category{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: $size500 + 100;
+    .category1,.category3{
+        width: 310px;
+        height: 320px;
+        position: relative;
+        background-color: #fff;
+        border: 2px solid $text-color;
+        border-top-left-radius: 150px;
+        border-top-right-radius: 150px;
+        .icon{
+            img{
+                position: absolute;
+                width: $size50 * 2;
+            }
+            .icon_bottom{
+                position: absolute;
+                top: 275px;
+                left: $size200 + 55;
+                z-index: 10;
+            }
+        }
+        .cat_img{
+            position: absolute;
+            top: 90px;
+            left: 12px;
+            width: 280px;
+        }
+    }
+    .category2,.category4{
+        width: 310px;
+        height: 320px;
+        position: relative;
+        background-color: #fff;
+        border: 2px solid $text-color;
+        border-top-left-radius: 150px;
+        border-top-right-radius: 150px;
+        .icon{
+            img{
+                position: absolute;
+                width: $size50 * 2;
+            }
+            .icon_top{
+                left: $size200 + 8;
+            }
+            .icon_bottom{
+                position: absolute;
+                top: 275px;
+                right: $size200 + 55;
+                z-index: 10;
+            }
+        }
+        .cat_img{
+            position: absolute;
+            top: 90px;
+            left: 12px;
+            width: 280px;
+        }
+    }
+}
+
+/* shop our section start */
+.shop_our{
+    height: 900px;
+    background: $background-color;
+    position: relative;
+    text-align: center;
+    .shop_icon{
+        img{
+            position: absolute;
+            width: 100px;
+        }
+        .shop_icon1{
+            top: 30px;
+            left: 100px;
+        }
+        .shop_icon2{
+            top: 200px;
+            right: 150px;
+        }
+    }
+    .shop_text{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: $size50;
+        h1{
+            font-size: 150px;
+        }
+        span{
+            img{
+                width: 700px;
+            }
+        }
+    }
+    .shop_card{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        .shop{
+            width: 300px;
+            height: 400px;
+            text-align: center;
+            margin-top: $size50;
+            img{
+                width: 100%;
+                height: 350px;
+                border-radius: 20px;
+            }
+            h4{
+                font-size: 20px;
+                font-weight: 500;
+            }
+        }
+    }
+    .btn{
+        background-color: $text-color;
+        color: $background-color;
+        border: none;
+        padding: 15px 25px;
+        margin-top: $size50;
+        font-size: 20px;
+        &:hover{
+            background-color: $background-color;
+            color: $text-color;
+            border: 2px solid $text-color;
+        }
+    }
+}
+
+/* meet martha section start */
+.meet{
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    .meet_img{
+        img{
+            width: $size500 * 1.7;
+        }
+    }
+    .meet_text{
+        width: 35%;
+        text-align: center;
+        h2{
+            font-size: 60px;
+            padding: 0 0 20px 0;
+        }
+        .btn{
+            color: $background-color;
+            background: $text-color;
+            margin-top: 30px;
+            padding: 15px 25px;
+            border: none;
+            &:hover{
+                color: $text-color;
+                background: $background-color;
+                border: 2px solid $text-color;
+            }
+        }
+    }
+}
+
+/* subscribe section start */
+.subscribe{
+    height: $size200 + 50;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: $background-color;
+    position: relative;
+    .subscribe_icon{
+        
+        .subscribe_icon1{
+            position: absolute;
+            width: 200px;
+            bottom: 180px;
+            left: $size500 * 1.7;
+        }
+        .subscribe_icon2{
+            position: absolute;
+            width: 150px;
+            right: 100px;
+            bottom: 180px;
+        }
+    }
+    .subscribe_text{
+        padding-top: $size50 + 10;
+        h1{
+            font-size: 80px;
+        }
+        p{
+            font-size: 30px;
+        }
+    }
+}
+
+/* footer section start */
+.footer{
+    background: $text-color;
+    color: $background-color;
+    text-align: center;
+    p{
+        font-size: 50px;
+    }
+}
+
+
+
+
+
+
+/* responsive design */
+@media (max-width: 1440px) {
+    .hero{
+        height: $size500 * 1.2;
+        .hero_img{
+            img{
+                bottom: $size50 * 8.5;
+                width: $size500 * 1.6;
+            }
+        }
+        .hero_text{
+            top: 570px;
+            h1{
+                font-size: 130px;
+                line-height: 130px;
+            }
+        }
+    }
+    .subscribe_icon1{
+        left: 600px !important;
+    }
+    .meet_text{
+        width: 100%;
+        padding-right: 100px !important;
+    }
+    .shop_our{
+        height: $size500 * 2;
+        h1{
+            font-size: 100px !important;
+        }
+    }
+}
+@media (max-width: 1200px) {
+    /* top bar section */
+    .topbar{
+        gap: $size50;
+        font-size: 14px;
+    }
+
+    /* navbar section */
+    .navbar{
+        ul{
+            gap: 80px;
+                li{
+                    font-size: 30px;
+                }
+        }
+    }
+
+    /* hero section */
+    .hero{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        height: $size500 * 2;
+        .hero_img{
+            img{
+                position: absolute;
+                bottom: $size50 * 8.3;
+                width: $size500 * 1.6;
+            }
+        }
+        .hero_text{
+            position: absolute;
+            right: $size50 * 3;
+            top: 570px;
+            h1{
+                font-size: 150px;
+                line-height: 130px;
+            }
+            p{
+                margin: auto;
+            }
+        }
+    }
+
+    /* category section */
+    .category {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 70px;
+        padding: 30px;
+        height: 800px;
+    }
+
+    /* shop our section */
+    .shop_our{
+        height: $size500 * 3;
+        .shop_text{
+            padding-top: 70px;
+            h1{
+                font-size: 80px;
+            }
+            span{
+                img{
+                    width: 500px;
+                }
+            }
+        }
+        .shop_card{
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 70px;
+            padding: 30px;
+            height: 800px;
+        }
+        .btn{
+            margin-top: 300px;
+        }
+    }
+
+    /* meet section */
+    .meet{
+    height: $size500 * 2;
+    flex-direction: column;
+    .meet_img{
+        img{
+            width: $size500 * 1.4;
+        }
+    }
+    .meet_text{
+        width: 90%;
+        h2{
+            font-size: 40px;
+            padding: 0 0 20px 0;
+        }
+    }
+    }
+
+    /* subscribe section */
+    .subscribe{
+        margin-top: 100px;
+        .subscribe_icon{
+            .subscribe_icon1{
+                left: 430px;
+            }
+            .subscribe_icon2{
+                width: 100px;
+            }
+        }
+    .subscribe_text{
+        padding-top: $size50 + 10;
+        h1{
+            font-size: 80px;
+        }
+        p{
+            font-size: 30px;
+        }
+    }
+    }
+
+    /* footer section */
+    .footer{
+        p{
+            font-size: 40px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    /* top bar section */
+    .topbar{
+        gap: 20px;
+        font-size: 10px;
+    }
+
+    /* header section */
+    .header{
+        .empty{
+            display: none;
+        }
+        .header_logo{
+            img{
+                margin-left: 0;
+                width: 250px;
+            }
+        }
+    }
+
+    /* navbar section */
+    .navbar{
+        ul{
+            gap: $size50;
+                li{
+                    font-size: 25px;
+                }
+        }
+    }
+
+    /* hero section */
+    .hero{
+        display: block;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        height: $size500 * 2;
+        .hero_img{
+            img{
+                position: absolute;
+                right: 20px;
+                bottom: $size50 * 8.7;
+                width: $size500 * 1.5;
+            }
+        }
+        .hero_text{
+            position: absolute;
+            right: 80px;
+            top: 570px;
+            h1{
+                font-size: 130px;
+                line-height: 130px;
+            }
+            p{
+                margin: auto;
+                font-size: 25px;
+            }
+        }
+    }
+
+    .meet_text{
+        padding-right: 0px !important;
+    }
+
+    /* shop our section */
+    .shop_our{
+        height: $size500 * 3;
+        .shop_text{
+            padding-top: 80px;
+            h1{
+                font-size: 60px !important;
+            }
+            span{
+                img{
+                    width: 400px;
+                }
+            }
+        }
+        .btn{
+            margin-top: 250px;
+        }
+    }
+
+    /* subscribe section */
+    .subscribe{
+        margin-top: 100px;
+        .subscribe_icon{
+            .subscribe_icon1{
+                left: 280px !important;
+            }
+        }
+    .subscribe_text{
+        padding-top: $size50 + 10;
+        h1{
+            font-size: 60px;
+        }
+        p{
+            font-size: 20px;
+        }
+    }
+    }
+
+    /* footer section */
+    .footer{
+        p{
+            font-size: 20px;
+        }
+    }
+}
+@media (max-width: 480px) {
+    /* top bar section */
+    .topbar p:first-child{
+        display: none;
+    }
+
+    /* header section */
+    .header{
+        .header_icon{
+            i{
+                font-size: 18px;
+                margin-right: 10px;
+            }
+        }
+        .header_logo{
+            img{
+                margin-left: 0;
+                width: $size200;
+            }
+        }
+    }
+    /* navbar section */
+    .navbar{
+        ul{
+            gap: 10px;
+                li{
+                    a{
+                        font-size: 15px;
+                    }
+                }
+        }
+    }
+
+        /* hero section */
+    .hero{
+        display: block;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        height: 550px;
+        .hero_img{
+            img{
+                position: absolute;
+                left: 10px;
+                bottom: $size50 * 4.5;
+                width: 450px;
+            }
+        }
+        .hero_text{
+            position: absolute;
+            left: 100px;
+            top: 320px;
+            h1{
+                font-size: 50px;
+                line-height: 50px;
+            }
+            p{
+                margin: 10px 0;
+                font-size: 15px;
+            }
+            .btn{
+                margin: 10px 0;
+                font-size: 10px;
+
+            }
+        }
+    }
+
+    /* category section */
+    .category {
+        height: $size500 * 4;
+    }
+
+    /* shop our section */
+    .shop_our{
+        height: $size500 * 4.8;
+        .shop_icon{
+            img{
+                width: $size50;
+            }
+            .shop_icon2{
+                top: 150px;
+            }
+        }
+        .shop_text{
+            padding-top: 80px;
+            h1{
+                font-size: 35px !important;
+            }
+            span{
+                img{
+                    width: 200px;
+                }
+            }
+        }
+        .btn{
+            margin-top: $size500 * 2.6;
+        }
+    }
+
+    /* meet section */
+    .meet{
+    height: $size500 * 2;
+    flex-direction: column;
+    .meet_img{
+        img{
+            width: 450px;
+        }
+    }
+    .meet_text{
+        width: 85%;
+    }
+    }
+
+    /* subscribe section */
+    .subscribe{
+        margin-top: 100px;
+        .subscribe_icon{
+            .subscribe_icon1{
+                left: 100px !important;
+            }
+            .subscribe_icon2{
+                display: none;
+            }
+        }
+    .subscribe_text{
+        padding-top: $size50 + 10;
+        h1{
+            font-size: 50px;
+        }
+        p{
+            font-size: 20px;
+        }
+    }
+    }
+
+    /* footer section */
+    .footer{
+        p{
+            font-size: 15px;
+        }
+    }
+}
